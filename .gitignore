@@ -1,0 +1,15 @@
+# generated files
+work/
+output/
+*.apk
+*.idsig
+*.log
+
+# secrets / local keystore
+keystore/*.jks
+keystore/*.keystore
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
